@@ -2,6 +2,8 @@
 
 *An instrument for the recently departed.*
 
+![Project cover](Ghostly Hands, Midnight Duet.png)
+
 **[Play Spectral](https://alanjacob387.github.io/spectral/)** · **[Devpost](https://devpost.com/software/spectral-7vgxre)**
 
 Death is hard on musicians. Piano keys won’t budge. Guitar picks fall straight through your fingers. Even a theremin needs a body that can disturb an electric field. Spectral gives the recently departed a way back onstage: a browser instrument you play with hand gestures and your gaze. Bring a webcam and, if you like, a second ghost.
