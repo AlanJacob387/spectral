@@ -62,4 +62,4 @@ Open [http://localhost:8000](http://localhost:8000) and allow webcam access. The
 
 We’d like to experiment with mouth tracking. Opening your mouth could add vibrato or swell a sustained note while your hands play chords and your eyes steer the stereo field. We’ll need a few volunteer ghosts willing to open their mouths without saying “boo.”
 
-Built by [Cindy Zhang](https://devpost.com/cxy-zhang16) and [Alan Jacob](https://github.com/AlanJacob387) for **Hack-or-Treat**, hosted by UofTHacks.
+Built by [Cindy Zhang](https://github.com/Cindyzzz616) and [Alan Jacob](https://github.com/AlanJacob387) for **Hack-or-Treat 2026**, hosted by UofTHacks.
