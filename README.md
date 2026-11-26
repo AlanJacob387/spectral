@@ -2,7 +2,7 @@
 
 *An instrument for the recently departed.*
 
-![Project cover](Ghostly Hands, Midnight Duet.png)
+![Project cover](/Ghostly Hands, Midnight Duet.png)
 
 **[Play Spectral](https://alanjacob387.github.io/spectral/)** · **[Devpost](https://devpost.com/software/spectral-7vgxre)**
 
